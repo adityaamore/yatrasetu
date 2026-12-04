@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/adityaamore/yatrasetu/main/public/yatrasetu-logo.jpg" width="88" alt="YatraSetu logo" />
+  <img src="https://yatrasetu-tau.vercel.app/yatrasetu-logo.jpg" width="88" alt="YatraSetu logo" />
 </p>
 
 <h1 align="center">YatraSetu — TripRescue</h1>
@@ -22,11 +22,13 @@ The app models a trip as a chain of dependent bookings. When one of them breaks,
 
 ## Demo
 
-<video src="https://yatrasetu-tau.vercel.app/demo.mp4" controls playsinline preload="metadata" poster="https://img.youtube.com/vi/thBEYGnhghw/maxresdefault.jpg" width="760">
-  <source src="https://yatrasetu-tau.vercel.app/demo.mp4" type="video/mp4" />
-</video>
+<p align="center">
+  <a href="https://youtu.be/thBEYGnhghw">
+    <img src="https://yatrasetu-tau.vercel.app/demo-preview.gif" width="760" alt="YatraSetu demo: delay a flight, watch the impact spread, apply a recovery plan" />
+  </a>
+</p>
 
-<p><em>2 min 28 sec: create a trip, delay a flight by two hours, follow the impact through the chain, compare three recovery plans, apply one, and land on the updated itinerary. Same video on <a href="https://youtu.be/thBEYGnhghw">YouTube</a>.</em></p>
+<p align="center"><em>Dashboard → two-hour delay → impact chain → recovery options → recovered itinerary. The full 2 min 28 sec walkthrough with narration is on <a href="https://youtu.be/thBEYGnhghw">YouTube</a>.</em></p>
 
 ## Why we built this
 
